@@ -164,7 +164,7 @@ AdaptiveRag/
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 ### Base URL
 ```
@@ -454,7 +454,7 @@ Create `Dockerfile` and `docker-compose.yml` for containerized deployment.
 
 ---
 
-## 📊 Performance Optimization
+##  Performance Optimization
 
 - **Document Chunking**: Configurable chunk size (1000 chars, 150 overlap)
 - **Vector Search**: Efficient similarity search with Qdrant
