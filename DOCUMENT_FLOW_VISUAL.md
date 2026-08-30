@@ -1,6 +1,6 @@
 # Document Flow - Visual Guide
 
-## 🔄 How Documents Flow Through the System
+##  How Documents Flow Through the System
 
 ### **Scenario 1: System Startup**
 
@@ -174,7 +174,7 @@
 
 ---
 
-## 📊 Document Storage State
+##  Document Storage State
 
 ### **Timeline**
 
@@ -262,7 +262,7 @@ TIME 5: Query Again
 
 ---
 
-## 🚀 Ready to Test!
+##  Ready to Test!
 
 You can now:
 

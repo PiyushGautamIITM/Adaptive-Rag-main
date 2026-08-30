@@ -4,7 +4,7 @@ Let me explain the complete flow:
 
 ---
 
-## 📊 Complete Document Upload & Retrieval Flow
+##  Complete Document Upload & Retrieval Flow
 
 ### **Step 1: Initial Startup (What happens now)**
 
@@ -144,7 +144,7 @@ Results returned to user
 
 ---
 
-## 🎯 Key Points
+##  Key Points
 
 ### ✅ **What the Dummy Placeholder Does**
 - Initializes FAISS vectorstore so the system can start
@@ -166,7 +166,7 @@ Results returned to user
 
 ---
 
-## 📝 Example Workflow
+##  Example Workflow
 
 ### **1. System Starts**
 ```
@@ -214,7 +214,7 @@ Queries can now search BOTH documents!
 
 ---
 
-## 🔧 Technical Details
+##  Technical Details
 
 ### FAISS Behavior
 
@@ -242,7 +242,7 @@ vectorstore = FAISS.from_documents(
 
 ---
 
-## ❓ FAQ
+##  FAQ
 
 **Q: Will the dummy placeholder interfere with my documents?**  
 A: No. When you upload documents, new chunks are added to FAISS. Search results will prioritize your real documents over the dummy placeholder.
@@ -268,7 +268,7 @@ A: Currently, you'd need to restart the system or rebuild the FAISS index withou
 
 ---
 
-## 💡 How to Test
+## How to Test
 
 ### **1. Start the System**
 ```bash
@@ -296,7 +296,7 @@ curl -X POST http://localhost:8000/rag/query \
 
 ---
 
-## ✅ Summary
+##  Summary
 
 | Question | Answer |
 |----------|--------|
