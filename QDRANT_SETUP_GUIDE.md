@@ -1,12 +1,12 @@
 # Qdrant Setup Guide - Free Tier Account & API Keys
 
-## 📋 Overview
+##  Overview
 
 This guide will walk you through setting up a **Qdrant** account with the free tier, creating a cluster, and obtaining the necessary API keys to use Qdrant as your vector database instead of FAISS.
 
 ---
 
-## 🔍 What is Qdrant?
+##  What is Qdrant?
 
 **Qdrant** is a high-performance vector database designed specifically for similarity search and AI applications. It provides:
 
@@ -19,7 +19,7 @@ This guide will walk you through setting up a **Qdrant** account with the free t
 
 ---
 
-## 🚀 Step 1: Create Qdrant Account
+##  Step 1: Create Qdrant Account
 
 ### **1.1 Visit Qdrant Cloud**
 Navigate to: https://cloud.qdrant.io/
@@ -67,7 +67,7 @@ Cluster Configuration:
 
 ---
 
-## 🔑 Step 3: Get API Keys
+## Step 3: Get API Keys
 
 ### **3.1 Access API Keys**
 1. In your dashboard, go to **"API Keys"** section

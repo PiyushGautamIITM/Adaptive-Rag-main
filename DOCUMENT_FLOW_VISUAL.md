@@ -236,7 +236,7 @@ TIME 5: Query Again
 
 ---
 
-## 🔑 Key Takeaways
+## Key Takeaways
 
 ```
 ┌─────────────────────────────────────────────────┐
